@@ -1,0 +1,78 @@
+body {
+    font-family: 'Tahoma', sans-serif;
+    background: #f4f7f6;
+    margin: 0;
+    direction: rtl;
+}
+
+.admin-container {
+    max-width: 1000px;
+    margin: 30px auto;
+    padding: 20px;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: white;
+    padding: 15px 25px;
+    border-radius: 10px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+    border-right: 5px solid #005a31;
+}
+
+.header-right { display: flex; align-items: center; gap: 15px; }
+.admin-logo { width: 50px; }
+
+.back-home {
+    text-decoration: none;
+    color: #c5a059;
+    font-weight: bold;
+    font-size: 14px;
+}
+
+.stats-bar {
+    background: #005a31;
+    color: white;
+    padding: 10px 20px;
+    border-radius: 8px;
+    margin: 20px 0;
+}
+
+.table-wrapper {
+    background: white;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 10px 20px rgba(0,0,0,0.05);
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th {
+    background: #f8f9fa;
+    color: #333;
+    padding: 15px;
+    border-bottom: 2px solid #eee;
+}
+
+td {
+    padding: 12px 15px;
+    border-bottom: 1px solid #eee;
+    text-align: center;
+}
+
+.btn-delete {
+    background: #ff4757;
+    color: white;
+    border: none;
+    padding: 6px 12px;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.btn-delete:hover { background: #ff6b81; }

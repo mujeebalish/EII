@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>پنل مدیریت - Emirate Islami Institute</title>
+    <link rel="stylesheet" href="admin.css">
+</head>
+<body>
+    <div class="admin-container">
+        <header>
+            <div class="header-right">
+                <img src="../Images/ema.png" alt="Logo" class="admin-logo">
+                <h2>لیست کنترل مدیریت</h2>
+            </div>
+            <a href="../index.html" class="back-home">بازگشت به خانه ←</a>
+        </header>
+
+        <div class="stats-bar">
+            <span>تعداد کل دانشجویان ثبت شده: <strong id="total-count">۰</strong></span>
+        </div>
+
+        <div class="table-wrapper">
+            <table>
+                <thead>
+                    <tr>
+                        <th>نام کامل</th>
+                        <th>ایمیل</th>
+                        <th>رمز عبور</th>
+                        <th>تاریخ ثبت‌نام</th>
+                        <th>عملیات</th>
+                    </tr>
+                </thead>
+                <tbody id="student-table-body">
+                    </tbody>
+            </table>
+        </div>
+    </div>
+
+    <script src="main.js"></script>
+</body>
+</html>
